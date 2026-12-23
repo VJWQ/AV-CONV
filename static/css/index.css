@@ -176,4 +176,41 @@ body {
   margin: 0 auto;
 }
 
+.paper-venue {
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: center;
+}
+.cite-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+.cite-row h2.title, .cite-row h2 { margin: 0; }
+#copy-bib {
+  background: white;
+  border: 1px solid #b5bdc6;
+  color: #27394c;
+  border-radius: 6px;
+  padding: .52rem .85rem;
+  font-weight: 600;
+  font-family: inherit;
+  font-size: .9rem;
+  cursor: pointer;
+}
+#copy-bib:hover, #copy-bib:focus-visible { background: #eef5fb; }
+#bib { white-space: pre-wrap; overflow-wrap: anywhere; text-align: left; }
 
+@media (max-width: 768px) {
+  .hero.bg-section .hero-body { padding: 1.6rem 1rem; }
+  .hero .title-wrapper { max-width: 100%; padding: 1.25rem .75rem; }
+  .hero .publication-title { font-size: clamp(1.6rem, 7.2vw, 2.35rem); text-wrap: balance; }
+  .hero .publication-authors.is-size-5 { font-size: 1.04rem !important; }
+  .link-block .button { font-size: .9rem; }
+  #bib { font-size: .8rem; padding: 1rem; }
+}
+@media (max-width: 768px) { .hero .author-block { display: inline; } }

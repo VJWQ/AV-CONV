@@ -1,12 +1,98 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="description"
-        content="Predict Ego-Exocentric Conversational Graph from egocentric audio-visual input.">
-  <meta name="keywords" content="avconv, egoexoconv, convgraph">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Audio-Visual Conversational Graph</title>
+  <title>AV-CONV: The Audio-Visual Conversational Graph | CVPR 2024</title>
+  <meta name="description" content="AV-CONV predicts who is speaking and listening to whom in multi-party conversations using first-person audio and video.">
+  <link rel="canonical" href="https://vjwq.github.io/AV-CONV/">
+  <meta property="og:title" content="AV-CONV: The Audio-Visual Conversational Graph | CVPR 2024">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AV-CONV">
+  <meta property="og:url" content="https://vjwq.github.io/AV-CONV/">
+  <meta property="og:description" content="AV-CONV predicts who is speaking and listening to whom in multi-party conversations using first-person audio and video.">
+  <meta property="og:image" content="https://vjwq.github.io/AV-CONV/preview.jpg">
+  <meta property="og:image:alt" content="AV-CONV predictions of who speaks and listens to whom">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AV-CONV: The Audio-Visual Conversational Graph | CVPR 2024">
+  <meta name="twitter:description" content="AV-CONV predicts who is speaking and listening to whom in multi-party conversations using first-person audio and video.">
+  <meta name="twitter:image" content="https://vjwq.github.io/AV-CONV/preview.jpg">
+  <meta name="twitter:image:alt" content="AV-CONV predictions of who speaks and listens to whom">
+  <meta name="citation_title" content="The Audio-Visual Conversational Graph: From an Egocentric-Exocentric Perspective">
+  <meta name="citation_author" content="Jia, Wenqi">
+  <meta name="citation_author" content="Liu, Miao">
+  <meta name="citation_author" content="Jiang, Hao">
+  <meta name="citation_author" content="Ananthabhotla, Ishwarya">
+  <meta name="citation_author" content="Rehg, James M.">
+  <meta name="citation_author" content="Ithapu, Vamsi Krishna">
+  <meta name="citation_author" content="Gao, Ruohan">
+  <meta name="citation_publication_date" content="2024">
+  <meta name="citation_conference_title" content="Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)">
+  <meta name="citation_arxiv_id" content="2312.12870">
+  <meta name="citation_abstract_html_url" content="https://vjwq.github.io/AV-CONV/">
+  <meta name="citation_firstpage" content="26396">
+  <meta name="citation_lastpage" content="26405">
+  <meta name="citation_pdf_url" content="https://vjwq.github.io/AV-CONV/assets/AVConv-paper.pdf">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "name": "The Audio-Visual Conversational Graph: From an Egocentric-Exocentric Perspective",
+  "headline": "The Audio-Visual Conversational Graph: From an Egocentric-Exocentric Perspective",
+  "alternateName": "AV-CONV",
+  "description": "AV-CONV predicts who is speaking and listening to whom in multi-party conversations using first-person audio and video.",
+  "url": "https://vjwq.github.io/AV-CONV/",
+  "inLanguage": "en",
+  "sameAs": [
+    "https://openaccess.thecvf.com/content/CVPR2024/html/Jia_The_Audio-Visual_Conversational_Graph_From_an_Egocentric-Exocentric_Perspective_CVPR_2024_paper.html",
+    "https://arxiv.org/abs/2312.12870"
+  ],
+  "image": "https://vjwq.github.io/AV-CONV/preview.jpg",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Wenqi Jia",
+      "url": "https://vjwq.github.io/"
+    },
+    {
+      "@type": "Person",
+      "name": "Miao Liu"
+    },
+    {
+      "@type": "Person",
+      "name": "Hao Jiang"
+    },
+    {
+      "@type": "Person",
+      "name": "Ishwarya Ananthabhotla"
+    },
+    {
+      "@type": "Person",
+      "name": "James M. Rehg"
+    },
+    {
+      "@type": "Person",
+      "name": "Vamsi Krishna Ithapu"
+    },
+    {
+      "@type": "Person",
+      "name": "Ruohan Gao"
+    }
+  ],
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2024"
+  },
+  "datePublished": "2024",
+  "pageStart": "26396",
+  "pageEnd": "26405",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://vjwq.github.io/AV-CONV/assets/AVConv-paper.pdf",
+    "encodingFormat": "application/pdf"
+  }
+}
+</script>
 
   <!-- Global site tag (gtag.js) - Google Analytics -->
   <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
@@ -27,19 +113,12 @@
         rel="stylesheet">
 
   <link rel="stylesheet" href="./static/css/bulma.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
   <link rel="stylesheet"
         href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="stylesheet" href="./static/css/index.css?v=20261222">
   <link rel="icon" type="image/png" href="assets/gt-logo.png">
 
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script defer src="./static/js/fontawesome.all.min.js"></script>
-  <script src="./static/js/bulma-carousel.min.js"></script>
-  <script src="./static/js/bulma-slider.min.js"></script>
-  <script src="./static/js/index.js"></script>
 </head>
 <body>
 
@@ -52,7 +131,8 @@
 
           <h1 class="title is-1 publication-title">
             The Audio-Visual Conversational Graph: <br/>
-            From an Ego-Exocentric Perspective</h1>
+            From an Egocentric-Exocentric Perspective</h1>
+          <p class="paper-venue">CVPR 2024</p>
 
 
 
@@ -60,11 +140,11 @@
             <span class="author-block">
               <a href="https://vjwq.github.io/">Wenqi Jia</a><sup>1,2*</sup>,&nbsp;
               <a href="https://aptx4869lm.github.io/">Miao Liu</a><sup>4</sup>,&nbsp;
-              <a href="https://www.hao-jiang.net/">Hao Jiang</a>,<sup>2</sup>,&nbsp;
+              <a href="https://www.hao-jiang.net/">Hao Jiang</a><sup>2</sup>,&nbsp;
               <a href="https://www.ishwarya.me/">Ishwarya Ananthabhotla</a><sup>2</sup>,<br>
               <a href="https://rehg.org/">James M. Rehg</a><sup>3</sup>,&nbsp;
               <a href="https://www.vamsiithapu.com/">Vamsi Krishna Ithapu</a><sup>2</sup>,&nbsp;
-              <a href="https://ruohangao.github.io/">Ruohan Gao</a><sup>2</sup>
+              <a href="https://ruohangao.github.io/">Ruohan Gao</a><sup>2</sup></span>
           </div>
 
           <div class="is-size-5 publication-authors">
@@ -127,7 +207,7 @@
               </span> -->
               <!-- Code Link. -->
               <span class="link-block">
-                <a href="https://github.com/VJWQ/AV-CONV.git"
+                <a href="https://github.com/VJWQ/AV-CONV"
                    class="external-link button is-normal is-rounded is-dark">
                   <span class="icon">
                       <i class="fab fa-github"></i>
@@ -135,15 +215,13 @@
                   <span>Code</span>
                   </a>
               </span>
-              <!-- Dataset Link. -->
               <span class="link-block">
-                <a href=""
+                <a href="https://github.com/VJWQ/AV-CONV#-data-preparation"
                    class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                      <i class="far fa-images"></i>
-                  </span>
-                  <span><font color="#ABB0B8">Data</font></span>
-                  </a>
+                  <span class="icon"><i class="fas fa-info-circle"></i></span>
+                  <span>Data availability</span>
+                </a>
+              </span>
             </div>
           </div>
 
@@ -160,8 +238,8 @@
 
   <div class="container is-max-desktop">
     <div style="text-align: center;">
-        <img src="assets/teaser1.png"  style="width:70%;max-width:70%">
-        <img src="assets/teaser2.png"  style="width:70%;max-width:70%">
+        <img src="assets/teaser1.png" alt="Egocentric video and conversational interactions among participants"  style="width:70%;max-width:70%">
+        <img src="assets/teaser2.png" alt="Conversational graph showing speaking and listening relationships"  style="width:70%;max-width:70%">
 
       <h2 class="subtitle has-text-centered">
 
@@ -215,7 +293,7 @@
       <div class="column is-four-fifths">
         <h2 class="title is-3">Method</h2>
         <div class="content has-text-justified">
-          <img src="assets/model.png"  style="width:100%;max-width:100%">
+          <img src="assets/model.png" alt="AV-CONV combines visual and audio features to predict conversational graph edges"  style="width:100%;max-width:100%">
           <!-- Our model takes multiple egocentric frames and multi-channel audio signals.  -->
           <p>
             <b>(a)</b> For each frame, faces of social partners are cropped to serve as raw visual input, 
@@ -226,7 +304,7 @@
           <p>
             <b>(b)</b> After obtaining temporal Audio-Visual feature tubes of video length, they are flattened 
             into a token to be fed into the Conversational Attention Module to produce augmented Single Head 
-            Feature feature. Egocentric Classifiers directly take them to predict Egocentric Edge Attributes, 
+            Feature. Egocentric Classifiers directly take them to predict Egocentric Edge Attributes,
             and pairs of these features are arbitrarily combined to generate pairwise audio-visual features to 
             predict Exocentric Edge Attributes.
           </p>
@@ -312,15 +390,18 @@
 
 <section class="section" id="BibTeX">
   <div class="container is-max-desktop content">
-    <h2 class="title">BibTeX</h2>
-    <pre><code>
-      @inproceedings{jia2024audio,
-        &nbsp; title={The Audio-Visual Conversational Graph: From an Egocentric-Exocentric Perspective},
-        &nbsp; author={Jia, Wenqi and Liu, Miao and Jiang, Hao and Ananthabhotla, Ishwarya and Rehg, James M and Ithapu, Vamsi Krishna and Gao, Ruohan},
-        &nbsp; booktitle={Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
-        &nbsp; year={2024}
-      }
-    </code></pre>
+    <div class="cite-row">
+      <h2 class="title">BibTeX</h2>
+      <button id="copy-bib" type="button" aria-live="polite">Copy BibTeX</button>
+    </div>
+    <pre id="bib"><code>@inproceedings{jia2024audio,
+  title = {The Audio-Visual Conversational Graph: From an Egocentric-Exocentric Perspective},
+  author = {Jia, Wenqi and Liu, Miao and Jiang, Hao and Ananthabhotla, Ishwarya and Rehg, James M. and Ithapu, Vamsi Krishna and Gao, Ruohan},
+  booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},
+  year = {2024},
+  pages = {26396--26405},
+  url = {https://openaccess.thecvf.com/content/CVPR2024/html/Jia_The_Audio-Visual_Conversational_Graph_From_an_Egocentric-Exocentric_Perspective_CVPR_2024_paper.html}
+}</code></pre>
   </div>
 </section>
 
@@ -344,5 +425,22 @@
   </div>
 </section>
 
+<script>
+  document.getElementById('copy-bib').addEventListener('click', async function () {
+    const code = document.getElementById('bib');
+    try {
+      await navigator.clipboard.writeText(code.textContent.trim());
+      this.textContent = 'Copied';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(code);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      this.textContent = 'Selected · Copy manually';
+    }
+    setTimeout(() => { this.textContent = 'Copy BibTeX'; }, 2200);
+  });
+</script>
 </body>
 </html>
